@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  breed: MyString
+  string: MyString
+  image_url: MyString
+  sub_breeds: MyText
+
+two:
+  breed: MyString
+  string: MyString
+  image_url: MyString
+  sub_breeds: MyText
