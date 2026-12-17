@@ -1,0 +1,16 @@
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/stringio-3.2.3/ext/stringio
+/usr/bin/ruby3.1 -I /usr/lib/ruby/vendor_ruby -r ./siteconf20261216-23773-pbsvg8.rb extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/stringio-3.2.3/ext/stringio
+make DESTDIR\= clean
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/stringio-3.2.3/ext/stringio
+make DESTDIR\=
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/stringio-3.2.3/ext/stringio
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20261216-23773-glflqp

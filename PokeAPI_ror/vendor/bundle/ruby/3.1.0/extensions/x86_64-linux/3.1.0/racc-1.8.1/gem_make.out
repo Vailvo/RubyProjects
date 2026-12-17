@@ -1,0 +1,15 @@
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+/usr/bin/ruby3.1 -I /usr/lib/ruby/vendor_ruby -r ./siteconf20261216-23773-qiqefn.rb extconf.rb
+creating Makefile
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= clean
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\=
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20261216-23773-1ggg4v/racc

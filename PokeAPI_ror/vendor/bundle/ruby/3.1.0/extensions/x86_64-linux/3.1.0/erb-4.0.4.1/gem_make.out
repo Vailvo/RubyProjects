@@ -1,0 +1,15 @@
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/erb-4.0.4.1/ext/erb/escape
+/usr/bin/ruby3.1 -I /usr/lib/ruby/vendor_ruby -r ./siteconf20261216-23773-m8bqxq.rb extconf.rb
+creating Makefile
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/erb-4.0.4.1/ext/erb/escape
+make DESTDIR\= clean
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/erb-4.0.4.1/ext/erb/escape
+make DESTDIR\=
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/erb-4.0.4.1/ext/erb/escape
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20261216-23773-14e3vt/erb

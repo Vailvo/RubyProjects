@@ -1,0 +1,672 @@
+  [1m[35m (101.4ms)[0m  [1m[35mCREATE DATABASE "poke_api_ror_development" ENCODING = 'unicode'[0m
+Started POST "/teams" for 127.0.0.1 at 2026-12-16 20:31:06 -0600
+  
+ActiveRecord::ConnectionNotEstablished (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+):
+
+Causes:
+PG::ConnectionBad (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+)
+  
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:69:in `rescue in new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:57:in `new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:987:in `connect'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:999:in `reconnect'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:677:in `block (2 levels) in reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:1236:in `attempt_configure_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:676:in `block in reconnect!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:675:in `reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:785:in `block in verify!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:773:in `verify!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:793:in `connect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:999:in `block in with_raw_connection'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:998:in `with_raw_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:128:in `quote_string'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/quoting.rb:76:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:122:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1099:in `quoted_scope'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1076:in `data_source_sql'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/schema_statements.rb:60:in `table_exists?'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:54:in `block in create_table'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/connection_pool.rb:431:in `with_connection'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:53:in `create_table'
+activerecord (7.2.4) lib/active_record/migration.rb:1434:in `initialize'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `new'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `open'
+activerecord (7.2.4) lib/active_record/migration.rb:776:in `block (2 levels) in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration/pending_migration_connection.rb:8:in `with_temporary_pool'
+activerecord (7.2.4) lib/active_record/migration.rb:775:in `block in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `each'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:753:in `check_pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:663:in `block (2 levels) in call'
+activesupport (7.2.4) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (7.2.4) lib/active_record/migration.rb:668:in `block in call'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `synchronize'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (7.2.4) lib/active_support/callbacks.rb:101:in `run_callbacks'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (7.2.4) lib/rails/rack/logger.rb:41:in `call_app'
+railties (7.2.4) lib/rails/rack/logger.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/request_id.rb:33:in `call'
+rack (3.2.9) lib/rack/runtime.rb:24:in `call'
+activesupport (7.2.4) lib/active_support/cache/strategy/local_cache_middleware.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.9) lib/rack/sendfile.rb:131:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (7.2.4) lib/rails/engine.rb:535:in `call'
+puma (8.2.0) lib/puma/configuration.rb:316:in `call'
+puma (8.2.0) lib/puma/response.rb:83:in `block in handle_request'
+puma (8.2.0) lib/puma/thread_pool.rb:518:in `with_force_shutdown'
+puma (8.2.0) lib/puma/response.rb:82:in `handle_request'
+puma (8.2.0) lib/puma/server.rb:561:in `process_client'
+puma (8.2.0) lib/puma/server.rb:267:in `block in run'
+puma (8.2.0) lib/puma/thread_pool.rb:247:in `block in spawn_thread'
+Started GET "/teams/1" for 127.0.0.1 at 2026-12-16 20:31:50 -0600
+  
+ActiveRecord::ConnectionNotEstablished (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+):
+
+Causes:
+PG::ConnectionBad (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+)
+  
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:69:in `rescue in new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:57:in `new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:987:in `connect'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:999:in `reconnect'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:677:in `block (2 levels) in reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:1236:in `attempt_configure_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:676:in `block in reconnect!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:675:in `reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:785:in `block in verify!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:773:in `verify!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:793:in `connect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:999:in `block in with_raw_connection'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:998:in `with_raw_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:128:in `quote_string'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/quoting.rb:76:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:122:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1099:in `quoted_scope'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1076:in `data_source_sql'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/schema_statements.rb:60:in `table_exists?'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:54:in `block in create_table'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/connection_pool.rb:431:in `with_connection'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:53:in `create_table'
+activerecord (7.2.4) lib/active_record/migration.rb:1434:in `initialize'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `new'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `open'
+activerecord (7.2.4) lib/active_record/migration.rb:776:in `block (2 levels) in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration/pending_migration_connection.rb:8:in `with_temporary_pool'
+activerecord (7.2.4) lib/active_record/migration.rb:775:in `block in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `each'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:753:in `check_pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:663:in `block (2 levels) in call'
+activesupport (7.2.4) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (7.2.4) lib/active_record/migration.rb:668:in `block in call'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `synchronize'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (7.2.4) lib/active_support/callbacks.rb:101:in `run_callbacks'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (7.2.4) lib/rails/rack/logger.rb:41:in `call_app'
+railties (7.2.4) lib/rails/rack/logger.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/request_id.rb:33:in `call'
+rack (3.2.9) lib/rack/runtime.rb:24:in `call'
+activesupport (7.2.4) lib/active_support/cache/strategy/local_cache_middleware.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.9) lib/rack/sendfile.rb:131:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (7.2.4) lib/rails/engine.rb:535:in `call'
+puma (8.2.0) lib/puma/configuration.rb:316:in `call'
+puma (8.2.0) lib/puma/response.rb:83:in `block in handle_request'
+puma (8.2.0) lib/puma/thread_pool.rb:518:in `with_force_shutdown'
+puma (8.2.0) lib/puma/response.rb:82:in `handle_request'
+puma (8.2.0) lib/puma/server.rb:561:in `process_client'
+puma (8.2.0) lib/puma/server.rb:267:in `block in run'
+puma (8.2.0) lib/puma/thread_pool.rb:247:in `block in spawn_thread'
+Started PATCH "/teams/1/slots/three" for 127.0.0.1 at 2026-12-16 20:32:19 -0600
+  
+ActiveRecord::ConnectionNotEstablished (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+):
+
+Causes:
+PG::ConnectionBad (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+)
+  
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:69:in `rescue in new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:57:in `new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:987:in `connect'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:999:in `reconnect'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:677:in `block (2 levels) in reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:1236:in `attempt_configure_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:676:in `block in reconnect!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:675:in `reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:785:in `block in verify!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:773:in `verify!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:793:in `connect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:999:in `block in with_raw_connection'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:998:in `with_raw_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:128:in `quote_string'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/quoting.rb:76:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:122:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1099:in `quoted_scope'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1076:in `data_source_sql'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/schema_statements.rb:60:in `table_exists?'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:54:in `block in create_table'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/connection_pool.rb:431:in `with_connection'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:53:in `create_table'
+activerecord (7.2.4) lib/active_record/migration.rb:1434:in `initialize'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `new'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `open'
+activerecord (7.2.4) lib/active_record/migration.rb:776:in `block (2 levels) in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration/pending_migration_connection.rb:8:in `with_temporary_pool'
+activerecord (7.2.4) lib/active_record/migration.rb:775:in `block in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `each'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:753:in `check_pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:663:in `block (2 levels) in call'
+activesupport (7.2.4) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (7.2.4) lib/active_record/migration.rb:668:in `block in call'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `synchronize'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (7.2.4) lib/active_support/callbacks.rb:101:in `run_callbacks'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (7.2.4) lib/rails/rack/logger.rb:41:in `call_app'
+railties (7.2.4) lib/rails/rack/logger.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/request_id.rb:33:in `call'
+rack (3.2.9) lib/rack/runtime.rb:24:in `call'
+activesupport (7.2.4) lib/active_support/cache/strategy/local_cache_middleware.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.9) lib/rack/sendfile.rb:131:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (7.2.4) lib/rails/engine.rb:535:in `call'
+puma (8.2.0) lib/puma/configuration.rb:316:in `call'
+puma (8.2.0) lib/puma/response.rb:83:in `block in handle_request'
+puma (8.2.0) lib/puma/thread_pool.rb:518:in `with_force_shutdown'
+puma (8.2.0) lib/puma/response.rb:82:in `handle_request'
+puma (8.2.0) lib/puma/server.rb:561:in `process_client'
+puma (8.2.0) lib/puma/server.rb:267:in `block in run'
+puma (8.2.0) lib/puma/thread_pool.rb:247:in `block in spawn_thread'
+Started DELETE "/teams/1/slots/three" for 127.0.0.1 at 2026-12-16 20:32:55 -0600
+  
+ActiveRecord::ConnectionNotEstablished (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+):
+
+Causes:
+PG::ConnectionBad (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+)
+  
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:69:in `rescue in new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:57:in `new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:987:in `connect'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:999:in `reconnect'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:677:in `block (2 levels) in reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:1236:in `attempt_configure_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:676:in `block in reconnect!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:675:in `reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:785:in `block in verify!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:773:in `verify!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:793:in `connect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:999:in `block in with_raw_connection'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:998:in `with_raw_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:128:in `quote_string'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/quoting.rb:76:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:122:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1099:in `quoted_scope'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1076:in `data_source_sql'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/schema_statements.rb:60:in `table_exists?'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:54:in `block in create_table'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/connection_pool.rb:431:in `with_connection'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:53:in `create_table'
+activerecord (7.2.4) lib/active_record/migration.rb:1434:in `initialize'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `new'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `open'
+activerecord (7.2.4) lib/active_record/migration.rb:776:in `block (2 levels) in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration/pending_migration_connection.rb:8:in `with_temporary_pool'
+activerecord (7.2.4) lib/active_record/migration.rb:775:in `block in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `each'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:753:in `check_pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:663:in `block (2 levels) in call'
+activesupport (7.2.4) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (7.2.4) lib/active_record/migration.rb:668:in `block in call'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `synchronize'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (7.2.4) lib/active_support/callbacks.rb:101:in `run_callbacks'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (7.2.4) lib/rails/rack/logger.rb:41:in `call_app'
+railties (7.2.4) lib/rails/rack/logger.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/request_id.rb:33:in `call'
+rack (3.2.9) lib/rack/runtime.rb:24:in `call'
+activesupport (7.2.4) lib/active_support/cache/strategy/local_cache_middleware.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.9) lib/rack/sendfile.rb:131:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (7.2.4) lib/rails/engine.rb:535:in `call'
+puma (8.2.0) lib/puma/configuration.rb:316:in `call'
+puma (8.2.0) lib/puma/response.rb:83:in `block in handle_request'
+puma (8.2.0) lib/puma/thread_pool.rb:518:in `with_force_shutdown'
+puma (8.2.0) lib/puma/response.rb:82:in `handle_request'
+puma (8.2.0) lib/puma/server.rb:561:in `process_client'
+puma (8.2.0) lib/puma/server.rb:267:in `block in run'
+puma (8.2.0) lib/puma/thread_pool.rb:247:in `block in spawn_thread'
+Started POST "/teams" for 127.0.0.1 at 2026-12-16 20:33:44 -0600
+  
+ActiveRecord::ConnectionNotEstablished (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+):
+
+Causes:
+PG::ConnectionBad (connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+)
+  
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:69:in `rescue in new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:57:in `new_client'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:987:in `connect'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql_adapter.rb:999:in `reconnect'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:677:in `block (2 levels) in reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:1236:in `attempt_configure_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:676:in `block in reconnect!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:675:in `reconnect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:785:in `block in verify!'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:773:in `verify!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:793:in `connect!'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:999:in `block in with_raw_connection'
+activesupport (7.2.4) lib/active_support/concurrency/null_lock.rb:9:in `synchronize'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract_adapter.rb:998:in `with_raw_connection'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:128:in `quote_string'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/quoting.rb:76:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/quoting.rb:122:in `quote'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1099:in `quoted_scope'
+activerecord (7.2.4) lib/active_record/connection_adapters/postgresql/schema_statements.rb:1076:in `data_source_sql'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/schema_statements.rb:60:in `table_exists?'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:54:in `block in create_table'
+activerecord (7.2.4) lib/active_record/connection_adapters/abstract/connection_pool.rb:431:in `with_connection'
+activerecord (7.2.4) lib/active_record/schema_migration.rb:53:in `create_table'
+activerecord (7.2.4) lib/active_record/migration.rb:1434:in `initialize'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `new'
+activerecord (7.2.4) lib/active_record/migration.rb:1282:in `open'
+activerecord (7.2.4) lib/active_record/migration.rb:776:in `block (2 levels) in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration/pending_migration_connection.rb:8:in `with_temporary_pool'
+activerecord (7.2.4) lib/active_record/migration.rb:775:in `block in pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `each'
+activerecord (7.2.4) lib/active_record/migration.rb:774:in `pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:753:in `check_pending_migrations'
+activerecord (7.2.4) lib/active_record/migration.rb:663:in `block (2 levels) in call'
+activesupport (7.2.4) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (7.2.4) lib/active_record/migration.rb:668:in `block in call'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `synchronize'
+activerecord (7.2.4) lib/active_record/migration.rb:660:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (7.2.4) lib/active_support/callbacks.rb:101:in `run_callbacks'
+actionpack (7.2.4) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (7.2.4) lib/rails/rack/logger.rb:41:in `call_app'
+railties (7.2.4) lib/rails/rack/logger.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/request_id.rb:33:in `call'
+rack (3.2.9) lib/rack/runtime.rb:24:in `call'
+activesupport (7.2.4) lib/active_support/cache/strategy/local_cache_middleware.rb:29:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (7.2.4) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.9) lib/rack/sendfile.rb:131:in `call'
+actionpack (7.2.4) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (7.2.4) lib/rails/engine.rb:535:in `call'
+puma (8.2.0) lib/puma/configuration.rb:316:in `call'
+puma (8.2.0) lib/puma/response.rb:83:in `block in handle_request'
+puma (8.2.0) lib/puma/thread_pool.rb:518:in `with_force_shutdown'
+puma (8.2.0) lib/puma/response.rb:82:in `handle_request'
+puma (8.2.0) lib/puma/server.rb:561:in `process_client'
+puma (8.2.0) lib/puma/server.rb:267:in `block in run'
+puma (8.2.0) lib/puma/thread_pool.rb:247:in `block in spawn_thread'
+  [1m[35m (186.0ms)[0m  [1m[35mCREATE DATABASE "poke_api_ror_development" ENCODING = 'unicode'[0m
+  [1m[35m (212.2ms)[0m  [1m[35mCREATE DATABASE "poke_api_ror_test" ENCODING = 'unicode'[0m
+  [1m[35m (101.7ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY)[0m
+  [1m[35m (71.0ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[35m (0.3ms)[0m  [1m[34mSELECT pg_try_advisory_lock(5328921582341103075)[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.9ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = $1 ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1[0m  [[nil, "environment"]]
+  [1m[36mActiveRecord::InternalMetadata Create (23.9ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2026-12-17 02:40:18.656477', '2026-12-17 02:40:18.656480') RETURNING "key"[0m
+Migrating to CreateTeams (20261217022407)
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[35m (35.2ms)[0m  [1m[35mCREATE TABLE "teams" ("id" bigserial primary key, "name" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.4ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20261217022407') RETURNING "version"[0m
+  [1m[36mTRANSACTION (13.3ms)[0m  [1m[35mCOMMIT[0m
+Migrating to CreateCreatures (20261217022502)
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[35m (36.4ms)[0m  [1m[35mCREATE TABLE "creatures" ("id" bigserial primary key, "provider" character varying, "external_id" character varying, "name" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.5ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20261217022502') RETURNING "version"[0m
+  [1m[36mTRANSACTION (24.1ms)[0m  [1m[35mCOMMIT[0m
+Migrating to CreateTeamSlots (20261217022558)
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[35m (75.2ms)[0m  [1m[35mCREATE TABLE "team_slots" ("id" bigserial primary key, "team_id" bigint NOT NULL, "creature_id" bigint, "slot" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, CONSTRAINT "fk_rails_bb5d4e918c"
+FOREIGN KEY ("team_id")
+  REFERENCES "teams" ("id")
+, CONSTRAINT "fk_rails_1bccee53ea"
+FOREIGN KEY ("creature_id")
+  REFERENCES "creatures" ("id")
+)[0m
+  [1m[35m (14.5ms)[0m  [1m[35mCREATE INDEX "index_team_slots_on_team_id" ON "team_slots" ("team_id")[0m
+  [1m[35m (13.8ms)[0m  [1m[35mCREATE INDEX "index_team_slots_on_creature_id" ON "team_slots" ("creature_id")[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.5ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20261217022558') RETURNING "version"[0m
+  [1m[36mTRANSACTION (6.8ms)[0m  [1m[35mCOMMIT[0m
+  [1m[35m (0.5ms)[0m  [1m[34mSELECT pg_advisory_unlock(5328921582341103075)[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Started POST "/teams" for 127.0.0.1 at 2026-12-16 20:41:06 -0600
+  [1m[36mActiveRecord::SchemaMigration Load (0.8ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by TeamsController#create as */*
+  [1m[36mCreature Load (0.3ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "568"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (0.3ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "568"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.6ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "568"], ["name", "trubbish"], ["created_at", "2026-12-17 02:41:06.819994"], ["updated_at", "2026-12-17 02:41:06.819994"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (16.7ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Load (0.6ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "236"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (2.0ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "236"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.4ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "236"], ["name", "tyrogue"], ["created_at", "2026-12-17 02:41:06.912214"], ["updated_at", "2026-12-17 02:41:06.912214"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (13.2ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Load (0.5ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "821"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (7.3ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "821"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.3ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "821"], ["name", "rookidee"], ["created_at", "2026-12-17 02:41:07.039495"], ["updated_at", "2026-12-17 02:41:07.039495"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (7.7ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Load (0.3ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "44"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (2.0ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "44"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.3ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "44"], ["name", "gloom"], ["created_at", "2026-12-17 02:41:07.143483"], ["updated_at", "2026-12-17 02:41:07.143483"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (14.0ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Load (0.5ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "40"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (2.1ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "40"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.6ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "40"], ["name", "wigglytuff"], ["created_at", "2026-12-17 02:41:07.257584"], ["updated_at", "2026-12-17 02:41:07.257584"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (8.9ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Load (0.5ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "387"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (2.3ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "387"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.4ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "387"], ["name", "turtwig"], ["created_at", "2026-12-17 02:41:07.357081"], ["updated_at", "2026-12-17 02:41:07.357081"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (14.2ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTeam Count (0.4ms)[0m  [1m[34mSELECT COUNT(*) FROM "teams"[0m
+  ↳ app/controllers/teams_controller.rb:17:in `create'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:17:in `create'
+  [1m[36mTeam Create (0.3ms)[0m  [1m[32mINSERT INTO "teams" ("name", "created_at", "updated_at") VALUES ($1, $2, $3) RETURNING "id"[0m  [["name", "Team 1"], ["created_at", "2026-12-17 02:41:07.427218"], ["updated_at", "2026-12-17 02:41:07.427218"]]
+  ↳ app/controllers/teams_controller.rb:17:in `create'
+  [1m[36mTRANSACTION (10.0ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:17:in `create'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (1.7ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "one"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.7ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 1], ["slot", "one"], ["created_at", "2026-12-17 02:41:07.450874"], ["updated_at", "2026-12-17 02:41:07.450874"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (9.5ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (1.4ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "two"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.4ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 2], ["slot", "two"], ["created_at", "2026-12-17 02:41:07.468261"], ["updated_at", "2026-12-17 02:41:07.468261"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (5.3ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (1.9ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "three"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.4ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 3], ["slot", "three"], ["created_at", "2026-12-17 02:41:07.480873"], ["updated_at", "2026-12-17 02:41:07.480873"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (13.3ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (1.4ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "four"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.5ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 4], ["slot", "four"], ["created_at", "2026-12-17 02:41:07.500750"], ["updated_at", "2026-12-17 02:41:07.500750"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (5.8ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (2.3ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "five"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.7ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 5], ["slot", "five"], ["created_at", "2026-12-17 02:41:07.515543"], ["updated_at", "2026-12-17 02:41:07.515543"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (15.3ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Exists? (2.4ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."team_id" = $2 LIMIT $3[0m  [["slot", "six"], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTeamSlot Create (0.4ms)[0m  [1m[32mINSERT INTO "team_slots" ("team_id", "creature_id", "slot", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["team_id", 1], ["creature_id", 6], ["slot", "six"], ["created_at", "2026-12-17 02:41:07.540184"], ["updated_at", "2026-12-17 02:41:07.540184"]]
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+  [1m[36mTRANSACTION (6.9ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:20:in `block in create'
+Completed 201 Created in 986ms (Views: 0.3ms | ActiveRecord: 189.7ms (32 queries, 0 cached) | GC: 59.8ms)
+
+
+Started GET "/teams/1" for 127.0.0.1 at 2026-12-16 20:42:41 -0600
+Processing by TeamsController#show as */*
+  Parameters: {"id"=>"1"}
+  [1m[36mTeam Load (0.4ms)[0m  [1m[34mSELECT "teams".* FROM "teams" WHERE "teams"."id" = $1 LIMIT $2[0m  [["id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.4ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 ORDER BY "team_slots"."id" ASC[0m  [["team_id", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mCreature Load (0.6ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."id" IN ($1, $2, $3, $4, $5, $6)[0m  [["id", 1], ["id", 2], ["id", 3], ["id", 4], ["id", 5], ["id", 6]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+Completed 200 OK in 29ms (Views: 0.3ms | ActiveRecord: 1.3ms (3 queries, 0 cached) | GC: 0.8ms)
+
+
+Started PATCH "/teams/1/slots/three" for 127.0.0.1 at 2026-12-16 20:44:23 -0600
+Processing by TeamsController#update_slot as */*
+  Parameters: {"pokemon"=>"mewtwo", "id"=>"1", "slot"=>"three", "team"=>{}}
+  [1m[36mTeam Load (0.7ms)[0m  [1m[34mSELECT "teams".* FROM "teams" WHERE "teams"."id" = $1 LIMIT $2[0m  [["id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.5ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 ORDER BY "team_slots"."id" ASC[0m  [["team_id", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mCreature Load (0.5ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."id" IN ($1, $2, $3, $4, $5, $6)[0m  [["id", 1], ["id", 2], ["id", 3], ["id", 4], ["id", 5], ["id", 6]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.3ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 AND "team_slots"."slot" = $2 ORDER BY "team_slots"."id" ASC LIMIT $3[0m  [["team_id", 1], ["slot", "three"], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:68:in `find_slot!'
+  [1m[36mCreature Load (0.4ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."provider" = $1 AND "creatures"."external_id" = $2 LIMIT $3[0m  [["provider", "pokeapi"], ["external_id", "150"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Exists? (1.3ms)[0m  [1m[34mSELECT 1 AS one FROM "creatures" WHERE "creatures"."external_id" = $1 AND "creatures"."provider" = $2 LIMIT $3[0m  [["external_id", "150"], ["provider", "pokeapi"], ["LIMIT", 1]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mCreature Create (0.2ms)[0m  [1m[32mINSERT INTO "creatures" ("provider", "external_id", "name", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"[0m  [["provider", "pokeapi"], ["external_id", "150"], ["name", "mewtwo"], ["created_at", "2026-12-17 02:44:23.326649"], ["updated_at", "2026-12-17 02:44:23.326649"]]
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (55.0ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/services/pokeapi_service.rb:16:in `find_or_create_creature'
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:40:in `update_slot'
+  [1m[36mTeamSlot Exists? (0.6ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."id" != $2 AND "team_slots"."team_id" = $3 LIMIT $4[0m  [["slot", "three"], ["id", 3], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:40:in `update_slot'
+  [1m[36mTeamSlot Update (0.7ms)[0m  [1m[33mUPDATE "team_slots" SET "creature_id" = $1, "updated_at" = $2 WHERE "team_slots"."id" = $3[0m  [["creature_id", 7], ["updated_at", "2026-12-17 02:44:23.398023"], ["id", 3]]
+  ↳ app/controllers/teams_controller.rb:40:in `update_slot'
+  [1m[36mTRANSACTION (6.7ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:40:in `update_slot'
+Completed 200 OK in 197ms (Views: 0.3ms | ActiveRecord: 72.6ms (9 queries, 0 cached) | GC: 0.0ms)
+
+
+Started DELETE "/teams/1/slots/three" for 127.0.0.1 at 2026-12-16 20:45:27 -0600
+Processing by TeamsController#destroy_slot as */*
+  Parameters: {"id"=>"1", "slot"=>"three"}
+  [1m[36mTeam Load (0.5ms)[0m  [1m[34mSELECT "teams".* FROM "teams" WHERE "teams"."id" = $1 LIMIT $2[0m  [["id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (1.0ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 ORDER BY "team_slots"."id" ASC[0m  [["team_id", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mCreature Load (0.8ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."id" IN ($1, $2, $3, $4, $5, $6)[0m  [["id", 1], ["id", 2], ["id", 7], ["id", 4], ["id", 5], ["id", 6]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.5ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 AND "team_slots"."slot" = $2 ORDER BY "team_slots"."id" ASC LIMIT $3[0m  [["team_id", 1], ["slot", "three"], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:68:in `find_slot!'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+  [1m[36mTeamSlot Exists? (2.5ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."id" != $2 AND "team_slots"."team_id" = $3 LIMIT $4[0m  [["slot", "three"], ["id", 3], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+  [1m[36mTeamSlot Update (0.6ms)[0m  [1m[33mUPDATE "team_slots" SET "creature_id" = $1, "updated_at" = $2 WHERE "team_slots"."id" = $3[0m  [["creature_id", nil], ["updated_at", "2026-12-17 02:45:27.350254"], ["id", 3]]
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+  [1m[36mTRANSACTION (49.5ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+Completed 200 OK in 74ms (Views: 0.3ms | ActiveRecord: 55.4ms (6 queries, 0 cached) | GC: 0.0ms)
+
+
+Started DELETE "/teams/1/slots/three" for 127.0.0.1 at 2026-12-16 20:46:44 -0600
+Processing by TeamsController#destroy_slot as */*
+  Parameters: {"id"=>"1", "slot"=>"three"}
+  [1m[36mTeam Load (0.5ms)[0m  [1m[34mSELECT "teams".* FROM "teams" WHERE "teams"."id" = $1 LIMIT $2[0m  [["id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.5ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 ORDER BY "team_slots"."id" ASC[0m  [["team_id", 1]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mCreature Load (0.6ms)[0m  [1m[34mSELECT "creatures".* FROM "creatures" WHERE "creatures"."id" IN ($1, $2, $3, $4, $5)[0m  [["id", 1], ["id", 2], ["id", 4], ["id", 5], ["id", 6]]
+  ↳ app/controllers/teams_controller.rb:62:in `set_team'
+  [1m[36mTeamSlot Load (0.5ms)[0m  [1m[34mSELECT "team_slots".* FROM "team_slots" WHERE "team_slots"."team_id" = $1 AND "team_slots"."slot" = $2 ORDER BY "team_slots"."id" ASC LIMIT $3[0m  [["team_id", 1], ["slot", "three"], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:68:in `find_slot!'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+  [1m[36mTeamSlot Exists? (2.2ms)[0m  [1m[34mSELECT 1 AS one FROM "team_slots" WHERE "team_slots"."slot" = $1 AND "team_slots"."id" != $2 AND "team_slots"."team_id" = $3 LIMIT $4[0m  [["slot", "three"], ["id", 3], ["team_id", 1], ["LIMIT", 1]]
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT[0m
+  ↳ app/controllers/teams_controller.rb:52:in `destroy_slot'
+Completed 200 OK in 24ms (Views: 0.6ms | ActiveRecord: 4.4ms (5 queries, 0 cached) | GC: 0.0ms)
+
+

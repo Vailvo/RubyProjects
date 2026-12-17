@@ -1,0 +1,24 @@
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/psych-5.5.4/ext/psych
+/usr/bin/ruby3.1 -I /usr/lib/ruby/vendor_ruby -r ./siteconf20261216-2798-kd5ol7.rb extconf.rb
+checking for yaml.h... yes
+checking for yaml_get_version() in -lyaml... yes
+creating Makefile
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/psych-5.5.4/ext/psych
+make DESTDIR\= clean
+cd libyaml && make clean
+/bin/sh: 1: cd: can't cd to libyaml
+make: [Makefile:281: clean-so] Error 2 (ignored)
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/psych-5.5.4/ext/psych
+make DESTDIR\=
+compiling psych.c
+compiling psych_emitter.c
+compiling psych_parser.c
+compiling psych_to_ruby.c
+compiling psych_yaml_tree.c
+linking shared-object psych.so
+
+current directory: /home/vailarvia1031/RubyProjects/PokeAPI_ror/vendor/bundle/ruby/3.1.0/gems/psych-5.5.4/ext/psych
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 psych.so ./.gem.20261216-2798-rpro0e
